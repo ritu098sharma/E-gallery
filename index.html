@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1><span class="green">e-Photo Gallery</span></h1>
+    <img src="iocl_logo.png" alt="IOCL Logo" class="logo">
+  </header>
+
+  <main>
+    <aside class="sidebar">
+      <ul class="folder-list">
+        <li>
+          <div class="folder" onclick="toggleFolder('2023')">📁 2023</div>
+          <ul id="2023" class="hidden">
+            <li onclick="showImages('2023')">View Photos</li>
+          </ul>
+        </li>
+
+        <li>
+          <div class="folder" onclick="toggleFolder('2024')">📁 2024</div>
+          <ul id="2024" class="hidden">
+            <li onclick="showImages('2024')">View Photos</li>
+          </ul>
+        </li>
+
+        <li>
+          <div class="folder" onclick="toggleFolder('2025')">📁 2025</div>
+          <ul id="2025" class="hidden">
+            <li ondblclick="showImages('2025')">View Photos</li>
+          </ul>
+        </li>
+      </ul>
+    </aside>
+
+    <section class="gallery" id="gallery">
+      <h2>Select a year to view photos</h2>
+    </section>
+  </main>
+
+  <footer>
+    <img src="iocl_logo.png" alt="IOCL Logo" class="footer-logo">
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
